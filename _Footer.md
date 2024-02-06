@@ -2,4 +2,4 @@
 
 **cp** copy
 
-**echo "text"** ausgabe von Text auf Monitor
+**echo "text"** Ausgabe von Text auf Monitor
