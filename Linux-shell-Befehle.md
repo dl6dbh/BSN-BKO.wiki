@@ -12,6 +12,10 @@
 |cat|dateiname| gibt Datei auf dem Monitor aus|
 |cp |quelle ziel |kopiert Datei|
 |find|Datei| suche nach Datei|
+|mv|quelle ziel| Datei umbenennen|
+|ls||Inhalt eines Verzeichnisses|
+|chmod|parameter|Rechte von Dateien verändern|
+
 
 mit z.b. "man cd" oder   "cd --help" bekommt man auf shell Ebene eine Hilfe 
 
