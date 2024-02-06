@@ -1,8 +1,6 @@
-**pwd** wo befinde ich mich gerade 
-
-**cp**  copy Datei
-
-**echo** "text" gibt text auf dem Monitor aus 
+| **pwd**        | wo befinde ich mich gerade | <br>
+| **cp**         | copy Datei                 | <br>
+| **echo** "text"| gibt text auf dem Monitor aus | <br>
 
 **cat**  gibt datei aus 
 
