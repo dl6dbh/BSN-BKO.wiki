@@ -1,1 +1,1 @@
-zhdt
+pwd  wo befinde ich mich gerade 
