@@ -1,7 +1,7 @@
 
 
  ##  Linux shell Befehle
-| Befehl | parameter | SW-Version |
+| Befehl | parameter |  |
 | ------------ | ------------ | ------------ |
 | cd |  | verzeichnis wechsel|
 | pwd| |  wo befindet sich der user |
@@ -9,5 +9,10 @@
 |printf|"text"| Ausgabe von text auf dem Monitor |
 |date|'+%d.%m.%Y %T Uhr'|06.02.2024 12:15:58 Uhr|
 |>||umlenkung von shell Befehlen in eine Datei|
+|cat|dateiname| gibt Datei auf dem Monitor aus|
+|cp |quelle ziel |kopiert Datei|
+|find|Datei| suche nach Datei|
+
+mit z.b. "man cd" oder   "cd --help" bekommt man auf shell Ebene eine Hilfe 
 
 
