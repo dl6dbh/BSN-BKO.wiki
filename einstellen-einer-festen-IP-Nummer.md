@@ -1,0 +1,11 @@
+Folgende Schritte zum Wechsel von einem DHCP-Klient auf eine statische IP-Adresse:
+
+    Greife auf das Terminal des jeweiligen Servers zu.
+    Erstelle eine Sicherung der Konfigurationsdatei "sudo cp /etc/network/interfaces /root/".
+    Finde den Ethernet-Namen und IP-Adresse für die auf deinem Server bereitgestellten Ethernet-Schnittstelle.
+    Editiere nun die Konfigurationsdatei "sudo vim /etc/network/interfaces".
+    Setze die Subnetz-Maske mit der Befehlszeile "netmask 255.255.255.0"
+    Setze die IP-Adresse des Gateways "gateway 192.168.178.1"
+    Setze die IP-Adresse/n des DNS-Auflösers "dns-nameservers 192.168.178.1 8.8.8.8"
+    Starte den Netzwerkdienst mit der Befehlszeile "sudo systemctl restart networking.service" neu und überprüfe mit der Befehlszeile "sudo systemctl status networking.service", ob alles reibungslos geklappt hat.
+
