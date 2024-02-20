@@ -7,5 +7,16 @@ Folgende Schritte zum Wechsel von einem DHCP-Klient auf eine statische IP-Adress
     Setze die Subnetz-Maske mit der Befehlszeile "netmask 255.255.255.0"
     Setze die IP-Adresse des Gateways "gateway 192.168.178.1"
     Setze die IP-Adresse/n des DNS-Auflösers "dns-nameservers 192.168.178.1 8.8.8.8"
-    Starte den Netzwerkdienst mit der Befehlszeile "sudo systemctl restart networking.service" neu und überprüfe mit der Befehlszeile "sudo systemctl status networking.service", ob alles reibungslos geklappt hat.
+    Starte den Netzwerkdienst mit der Befehlszeile "sudo systemctl restart networking.service" neu 
+    und überprüfe mit der Befehlszeile "sudo systemctl status networking.service", 
+    ob alles reibungslos geklappt hat.
 
+    Beispiel einer Datei /etc/network/interfaces
+    
+    auto eth0
+    iface eth0 inet static
+    address 192.168.1.155
+    netmask 255.0.0.0
+    gateway 192.168.1.2
+    dns-nameserver 192.168.1.2
+   
