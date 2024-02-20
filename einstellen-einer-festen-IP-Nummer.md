@@ -12,7 +12,8 @@ Folgende Schritte zum Wechsel von einem DHCP-Klient auf eine statische IP-Adress
     ob alles reibungslos geklappt hat.
 
     Beispiel einer Datei /etc/network/interfaces
-    
+    (muss angepasst werden)    
+
     auto eth0
     iface eth0 inet static
     address 192.168.1.155
@@ -20,3 +21,9 @@ Folgende Schritte zum Wechsel von einem DHCP-Klient auf eine statische IP-Adress
     gateway 192.168.1.2
     dns-nameserver 192.168.1.2
    
+    nach starten von
+    sudo systemctl restart networking.service  
+
+    testen mit ping getwayip
+    testen mit ping einer internetadresse
+
