@@ -9,7 +9,8 @@
 |printf|"text"| Ausgabe von text auf dem Monitor |
 |date|'+%d.%m.%Y %T Uhr'|06.02.2024 12:15:58 Uhr|
 |>||umlenkung von shell Befehlen in eine Datei|
-|>||umlenkung von shell Befehlen in eine Datei , wird an bestehende zeile angehängt|
+|>>||umlenkung von shell Befehlen in eine Datei,
+ wird an bestehende zeile angehängt|
 |cat|dateiname| gibt Datei auf dem Monitor aus|
 |cp |quelle ziel |kopiert Datei|
 |find|Datei| suche nach Datei|
