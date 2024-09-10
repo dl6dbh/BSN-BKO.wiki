@@ -17,8 +17,8 @@
 |ls||Inhalt eines Verzeichnisses|
 |chmod|parameter|Rechte von Dateien verändern|
 |sleep|10|wartet im script 10 sekuneden|
-
-
+|chmod|| dateirechte änderen siehe auch 'man chmod'| 
+|nano|dateiname|Editor um Dateien zu editieren|
 mit z.b. "man cd" oder   "cd --help" bekommt man auf shell Ebene eine Hilfe 
 
 
